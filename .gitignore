@@ -1,0 +1,32 @@
+# Synopsys generated output
+saved/
+work/
+synlib/
+*.ddc
+*.svf
+*.mr
+*.pvl
+*.syn
+*.log
+*.out
+*.vcd
+*.fsdb
+*.sdf
+
+# Generated netlists and reports
+*_postsyn.v
+*_postsyn.sdc
+reports/
+
+# Proprietary technology/library files
+tech/
+*.db
+*.lib
+*.lef
+*.tf
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

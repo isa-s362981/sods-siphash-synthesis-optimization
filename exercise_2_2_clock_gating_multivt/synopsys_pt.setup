@@ -1,0 +1,4 @@
+set technology "STcmos65"
+lappend search_path "./tech/${technology}"
+
+set link_library "* CORE65LPLVT_nom_1.20V_25C.db CORE65LPSVT_nom_1.20V_25C.db CORE65LPHVT_nom_1.20V_25C.db"

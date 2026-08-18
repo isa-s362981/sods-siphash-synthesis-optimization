@@ -1,0 +1,7 @@
+set snps [getenv "SYNOPSYS"]
+set technology "STcmos65"
+
+lappend search_path "./tech/${technology}"
+
+set target_library "CORE65LPLVT_nom_1.20V_25C.db CORE65LPSVT_nom_1.20V_25C.db CORE65LPHVT_nom_1.20V_25C.db"
+set link_library "* $target_library"
